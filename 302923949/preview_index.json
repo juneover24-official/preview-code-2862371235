@@ -1,7 +1,7 @@
 {
   "qq_number": "2862371235",
   "group_number": "302923949",
-  "updated_at": "2026-12-17T18:06:55+00:00",
+  "updated_at": "2026-12-17T18:08:36+00:00",
   "skins": [
     {
       "name": "乐狐-天气阴-闷",
@@ -9,6 +9,13 @@
       "thumb": "乐狐-天气阴-闷.bdi_py_26_light_thumb.png",
       "full": "乐狐-天气阴-闷.bdi_py_26_light_thumb.png",
       "file_id": "a73ecc9bd15188402a45877565449c14"
+    },
+    {
+      "name": "乐狐-天气阴-脆",
+      "file": "乐狐-天气阴-脆.bdi",
+      "thumb": "乐狐-天气阴-脆.bdi_py_26_light_thumb.png",
+      "full": "乐狐-天气阴-脆.bdi_py_26_light_thumb.png",
+      "file_id": "f30cac72a77c53c38101bd9433101bd4"
     }
   ]
 }
