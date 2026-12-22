@@ -1,7 +1,7 @@
 {
   "qq_number": "2862371235",
   "group_number": "302923949",
-  "updated_at": "2026-12-22T10:52:57+00:00",
+  "updated_at": "2026-12-22T11:19:36+00:00",
   "skins": [
     {
       "name": "乐狐-天气阴-闷",
@@ -58,6 +58,13 @@
       "thumb": "乐狐-无题诗-脆.bds_py_26_light_thumb.png",
       "full": "乐狐-无题诗-脆.bds_py_26_light_thumb.png",
       "file_id": "8d0de94e6e7a07e7119fb3e920a7ec48"
+    },
+    {
+      "name": "掉落-立体按键-黑白-闷脆",
+      "file": "掉落-立体按键-黑白-闷脆.bdi",
+      "thumb": "掉落-立体按键-黑白-闷脆.bdi_py_26_light_thumb.png",
+      "full": "掉落-立体按键-黑白-闷脆.bdi_py_26_light_thumb.png",
+      "file_id": "e96a236a2c666377c1878202b970df43"
     }
   ]
 }
